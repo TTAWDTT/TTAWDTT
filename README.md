@@ -3,9 +3,6 @@ I'm really interested in observation and operation in the latent space (or, sema
 I'm familiar with generative recommendation system, multi agent system and weather prediction network.    
 
 Now I'm concentrating in:
-- AI4AI
-- RSI(recursive self-improvement)
+- Agent benchmark, harness and RSI
 - CNOP(conditional nonlinear optimal perturbation)
-- JEPA
-- Tricks in Diffusion Models
 
